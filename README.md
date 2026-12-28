@@ -1,5 +1,7 @@
 # ТГ-Прокси бай апкЛайф
 
+📢 Telegram-канал: **[@apklife_android](https://t.me/apklife_android)**
+
 Android-приложение **TG Proxy** для быстрого подключения к проверенным MTProto-прокси Telegram.
 
 ## Возможности
